@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "SplitNest",
+    "slug": "splitnest",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "splitnest",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.splitnest.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6366F1",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.splitnest.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
